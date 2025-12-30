@@ -1,0 +1,57 @@
+We are looking for a Junior AI/ML Engineer who is passionate about building, training, and deploying machine learning models. The candidate should have strong fundamentals in Python, ML algorithms, and hands-on project experience.
+
+🛠️ Required Skills (VERY IMPORTANT FOR ATS)
+
+Programming
+
+Python
+
+SQL (basic)
+
+Machine Learning
+
+Supervised & Unsupervised Learning
+
+Regression, Classification
+
+Model evaluation (accuracy, precision, recall)
+
+Deep Learning (Basic)
+
+Neural Networks
+
+PyTorch or TensorFlow (basic)
+
+Data Handling
+
+NumPy
+
+Pandas
+
+Data preprocessing
+
+Tools
+
+Git / GitHub
+
+Jupyter Notebook
+
+FastAPI (basic – optional)
+
+
+
+Computer Science
+
+AI / Data Science
+
+Related field
+
+🧪 Good to Have
+
+Internships in AI / ML / Data Science
+
+Real-world ML projects
+
+Deployed models (API / web app)
+
+Certifications (Course etc.)
